@@ -1,0 +1,17 @@
+<svg width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shift Tested logo">
+  <g transform="rotate(-4 22 22)">
+    <circle cx="22" cy="22" r="19.5" fill="none" stroke="#B94E1A" stroke-width="1.6"/>
+    <circle cx="22" cy="22" r="16" fill="none" stroke="#B94E1A" stroke-width="1"/>
+    <path id="arcTop" d="M 8 24 A 14 14 0 0 1 36 24" fill="none"/>
+    <text font-family="'IBM Plex Mono', monospace" font-size="5.6" letter-spacing="1.5" fill="#262421">
+      <textPath href="#arcTop" startOffset="50%" text-anchor="middle">SHIFT&#160;&#8212;&#160;TESTED</textPath>
+    </text>
+    <g transform="translate(22 25)" stroke="#262421" stroke-width="1.7" stroke-linecap="round" fill="none">
+      <path d="M -7 3 L -2 3 L -2 -4"/>
+      <circle cx="-8.3" cy="3" r="1.7" fill="#262421" stroke="none"/>
+      <path d="M 7 3 L 2 3 L 2 -4"/>
+      <circle cx="8.3" cy="3" r="1.7" fill="#262421" stroke="none"/>
+      <path d="M -2 -4 L 2 -4" stroke="#B94E1A"/>
+    </g>
+  </g>
+</svg>
